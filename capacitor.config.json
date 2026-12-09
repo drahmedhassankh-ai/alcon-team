@@ -1,0 +1,13 @@
+{
+  "appId": "com.falcon.team",
+  "appName": "FALCON Team",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "iconColor": "#E8A317"
+    }
+  }
+}
